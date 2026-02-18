@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  width: 100%;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.05);
+  z-index: 1000;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar ul li {
+  margin-left: 25px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #c77dff;
+}
+
+/* Hero */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;   /* TAMBAH INI */
+}
+
+.profile {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #c77dff;
+  box-shadow: 0 0 25px #c77dff;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 10;
+  background: #111;
+}
+
+.neon-text {
+  color: #c77dff;
+  text-shadow: 0 0 10px #06a4ff, 0 0 30px #06a4ff;
+}
+
+.typing {.profile {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #c77dff;
+  box-shadow: 0 0 25px #c77dff;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 10;
+  background: #111;
+}
+  margin-top: 10px;
+  color: #ff4df0;
+}
+
+.neon-line {
+  width: 200px;
+  height: 4px;
+  background: linear-gradient(90deg, #c77dff, #ff4df0, #00f5ff);
+  margin: 20px ;
+  box-shadow: 0 0 20px #c77dff;
+}
+
+/* Projects */
+.projects {
+  padding: 100px 50px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: #c77dff;
+  text-shadow: 0 0 15px #c77dff;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  width: 260px;
+  padding: 30px;
+  border-radius: 20px;
+  background: #0a0a0a; /* kotak gelap */
+  border: 2px solid #c77dff; /* border terang */
+  transition: 0.4s;
+  position: relative;
+  box-shadow: 0 0 10px #c77dff;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, #000000, #1f1d1e, #000000);
+  z-index: -1;
+  filter: blur(15px);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #ff4df0;
+  box-shadow: 
+    0 0 15px hsl(325, 100%, 50%),
+    0 0 30px #ff009d,
+    0 0 45px #ff0095;
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+/* Bubble Background */
+.bubbles span {
+  position: absolute;
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: radial-gradient(circle, #c77dff, transparent);
+  animation: animate 15s linear infinite;
+}
+
+@keyframes animate {
+  0% { transform: translateY(100vh) scale(0); }
+  100% { transform: translateY(-10vh) scale(1); }
+}
+
+.social-page {
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.social-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.social-card {
+  width: 250px;
+  padding: 30px;
+  border-radius: 20px;
+  background: #0a0a0a;
+  border: 2px solid #c77dff;
+  transition: 0.4s;
+  box-shadow: 0 0 10px #c77dff;
+}
+
+.social-card i {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #e7e7e7;
+}
+
+.social-card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 0 15px #0023e7,
+    0 0 30px #ff00ff,
+    0 0 45px #3700ff;
+}
+
+.greeting-box {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 255, 255, 0.4);
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+  transition: 0.3s ease;
+}
+
+.greeting-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.8);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;   /* ini bikin semua turun ke bawah */
+  align-items: center;      /* tetap rata tengah */
+}
+.neon-line {
+  display: block;
+}
+
+.greeting-box {
+  display: block;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px; /* jarak dari navbar */
+}
+
+
+.profile {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  border: 3px solid #c77dff;
+  box-shadow: 0 0 25px #c77dff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile i {
+  font-size: 55px;
+  color: #888;
+}
